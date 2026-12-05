@@ -138,5 +138,9 @@ Eksperimen menggunakan pengaturan random seed untuk membantu menjaga konsistensi
 ## Author
 
 **Kelompok 6 – Pengolahan Citra Digital (PCD)**
+Anggota :
+- Adam Badiilah Anwar
+- Elsa Khairunisa
+- Afifa Azza Ayuningtias
 
 Repository ini berisi kode program, dataset yang digunakan, serta hasil eksperimen penelitian segmentasi citra eceng gondok.
