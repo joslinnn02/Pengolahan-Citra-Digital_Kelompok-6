@@ -138,6 +138,7 @@ Eksperimen menggunakan pengaturan random seed untuk membantu menjaga konsistensi
 ## Author
 
 **Kelompok 6 – Pengolahan Citra Digital (PCD)**
+
 Anggota :
 - Adam Badiilah Anwar
 - Elsa Khairunisa
